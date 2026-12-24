@@ -1,30 +1,42 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Garanto</title>
+<title>Nos applications</title>
+<meta name="description" content="Toutes nos applications pour iPhone, avec leurs liens vers l’App Store, l’assistance et la confidentialité.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="favicon.png">
 <link rel="stylesheet" href="style.css">
-<script>
-  (function () {
-    var connues = ["fr","en","es","de","it","pt","ro"];
-    var voulues = navigator.languages || [navigator.language || ''];
-    var langue = 'en';
-    for (var i = 0; i < voulues.length; i++) {
-      var code = String(voulues[i]).slice(0, 2).toLowerCase();
-      if (connues.indexOf(code) >= 0) { langue = code; break; }
-    }
-    location.replace(langue + '/index.html' + location.hash);
-  })();
-</script>
 </head>
 <body>
-<main class="choix">
-  <img src="icon.png" alt="" width="96" height="96">
-  <h1>Garanto</h1>
-  <ul><li><a href="fr/index.html" lang="fr">Français</a></li><li><a href="en/index.html" lang="en">English</a></li><li><a href="es/index.html" lang="es">Español</a></li><li><a href="de/index.html" lang="de">Deutsch</a></li><li><a href="it/index.html" lang="it">Italiano</a></li><li><a href="pt/index.html" lang="pt">Português</a></li><li><a href="ro/index.html" lang="ro">Română</a></li></ul>
+<header>
+  <h1>Nos applications</h1>
+  <p class="intro">Des applications simples, sans publicité, qui gardent vos données sur votre téléphone.</p>
+</header>
+<main>
+<!--
+  Une app = un <li class="app">. Pour en ajouter une : copier le bloc de Garanto, changer
+  le nom, la phrase, l’icône et les liens. Quand l’app est sur l’App Store, remplacer
+  <span class="bientot">…</span> par :
+  <a class="bouton" href="https://apps.apple.com/fr/app/…">Voir sur l’App Store</a>
+-->
+<ul class="apps">
+  <li class="app">
+    <img src="garanto/icon.png" alt="" width="72" height="72">
+    <h2><a href="garanto/fr/index.html">Garanto</a></h2>
+    <p>Vos tickets et vos garanties, toujours à portée de main.</p>
+    <div class="liens">
+      <span class="bientot">Bientôt sur l’App Store</span>
+      <a href="garanto/assistance.html">Assistance</a>
+      <a href="garanto/confidentialite.html">Confidentialité</a>
+      <a href="garanto/conditions.html">Conditions</a>
+    </div>
+  </li>
+</ul>
 </main>
+<footer>
+  <nav><a href="mentions-legales.html">Mentions légales</a></nav>
+</footer>
 </body>
 </html>
