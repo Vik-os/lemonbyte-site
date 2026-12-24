@@ -1,5 +1,5 @@
 /* Site de LemonByte. Le logo est un citron croqué. La tranche de l'accueil a 8 quartiers, comme les 8 bits d'un octet (« byte ») :
-   les quartiers foncés écrivent la lettre L (01001100). */
+   les quartiers foncés écrivent la lettre L (01001100). Le croc est un masque, les gouttes sont dessinées par-dessus. */
 @font-face {
   font-family: 'Bricolage';
   src: url('polices/bricolage.woff2') format('woff2');
@@ -133,6 +133,7 @@ footer {
 }
 .tranche {
   width: 620px;
+  overflow: visible;
   margin: -60px 0 -160px 40px;
   transform: rotate(-12deg);
 }
@@ -308,7 +309,7 @@ footer nav {
   .tranche {
     display: block;
     width: 420px;
-    margin: 24px -90px -190px auto;
+    margin: 64px -90px -190px auto;
   }
   .app {
     display: block;
