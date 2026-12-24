@@ -1,4 +1,4 @@
-/* Site de Lemonbyte. La tranche de citron a 8 quartiers, comme les 8 bits d'un octet (« byte ») :
+/* Site de Lemonbyte. Le logo est un citron croqué. La tranche de l'accueil a 8 quartiers, comme les 8 bits d'un octet (« byte ») :
    les quartiers foncés écrivent la lettre L (01001100). */
 @font-face {
   font-family: 'Bricolage';
@@ -87,8 +87,9 @@ footer {
   text-decoration: none;
 }
 .logo {
-  width: 34px;
-  height: 34px;
+  width: 40px;
+  height: 40px;
+  fill: currentColor;
 }
 .zeste {
   fill: var(--zeste);
