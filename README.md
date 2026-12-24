@@ -14,5 +14,5 @@ de l'éditeur (fichier `CNAME`).
   node site/generer.ts ../garanto-site/garanto /garanto/
   ```
 
-Adresses à donner à Apple pour Garanto : `https://<domaine>/garanto/confidentialite.html` et
-`https://<domaine>/garanto/assistance.html` (elles choisissent la langue du navigateur).
+Adresses à donner à Apple pour Garanto : `https://lemonbyte.fr/garanto/confidentialite.html` et
+`https://lemonbyte.fr/garanto/assistance.html` (elles choisissent la langue du navigateur).

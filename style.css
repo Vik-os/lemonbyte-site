@@ -100,3 +100,4 @@ footer p { margin: 0; }
   .app img { width: 56px; height: 56px; border-radius: 13px; }
   .app .liens { grid-column: 1 / -1; }
 }
+.marque { margin: 0 0 4px; font-weight: 600; color: var(--discret); letter-spacing: 0.02em; }
