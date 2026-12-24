@@ -8,6 +8,7 @@ de l'éditeur (fichier `CNAME`).
   de la vitrine dit comment ajouter une app ou mettre son lien App Store.
 - `mentions-legales.html` : obligatoire pour un site professionnel. Écrit à la main. Il reste à
   y mettre le nom de l'entrepreneur, le SIRET, l'adresse et le téléphone.
+- `renovcalc/assistance.html` : contact et questions courantes. Écrit à la main.
 - `renovcalc/confidentialite.html` : mêmes textes que `src/app/confidentialite.tsx` dans le dépôt
   de RenovCalc. Les changer ensemble.
 - `sitemap.xml` et `robots.txt` : pour les moteurs de recherche. Ajouter chaque nouvelle page à
