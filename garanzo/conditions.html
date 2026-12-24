@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garanzo</title>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+<script>
+  (function () {
+    var connues = ["fr","en","es","de","it","pt","ro"];
+    var voulues = navigator.languages || [navigator.language || ''];
+    var langue = 'en';
+    for (var i = 0; i < voulues.length; i++) {
+      var code = String(voulues[i]).slice(0, 2).toLowerCase();
+      if (connues.indexOf(code) >= 0) { langue = code; break; }
+    }
+    location.replace(langue + '/conditions.html' + location.hash);
+  })();
+</script>
+</head>
+<body>
+<main class="choix">
+  <img src="icon.png" alt="" width="96" height="96">
+  <h1>Garanzo</h1>
+  <ul><li><a href="fr/conditions.html" lang="fr">Français</a></li><li><a href="en/conditions.html" lang="en">English</a></li><li><a href="es/conditions.html" lang="es">Español</a></li><li><a href="de/conditions.html" lang="de">Deutsch</a></li><li><a href="it/conditions.html" lang="it">Italiano</a></li><li><a href="pt/conditions.html" lang="pt">Português</a></li><li><a href="ro/conditions.html" lang="ro">Română</a></li></ul>
+</main>
+</body>
+</html>

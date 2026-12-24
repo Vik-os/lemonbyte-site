@@ -14,12 +14,12 @@ de l'éditeur (fichier `CNAME`).
   `sitemap.xml`.
 - `images/` : captures des apps, avec des achats et des prix d'exemple.
 - `polices/` : Bricolage Grotesque (licence SIL OFL), servie par le site, sans Google Fonts.
-- `garanto/` : les pages de Garanto. **Ne pas modifier à la main** : elles sont produites par
+- `garanzo/` : les pages de Garanzo. **Ne pas modifier à la main** : elles sont produites par
   `site/generer.ts` dans le dépôt de l'application, à partir des mêmes textes que l'app :
 
   ```sh
-  node site/generer.ts ../garanto-site/garanto /garanto/
+  node site/generer.ts ../garanto-site/garanzo /garanzo/
   ```
 
-Adresses à donner à Apple pour Garanto : `https://lemonbyte.fr/garanto/confidentialite.html` et
-`https://lemonbyte.fr/garanto/assistance.html` (elles choisissent la langue du navigateur).
+Adresses à donner à Apple pour Garanzo : `https://lemonbyte.fr/garanzo/confidentialite.html` et
+`https://lemonbyte.fr/garanzo/assistance.html` (elles choisissent la langue du navigateur).
