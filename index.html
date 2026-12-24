@@ -1,30 +1,86 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Garanto</title>
-<meta name="color-scheme" content="light dark">
-<link rel="icon" href="favicon.png">
+<title>Lemonbyte, des applications qui ne collectent pas vos données</title>
+<meta name="description" content="Lemonbyte crée des applications simples pour le quotidien. Sans compte, sans publicité, et vos données restent sur votre téléphone.">
+<meta name="theme-color" content="#ffdd2e">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png">
 <link rel="stylesheet" href="style.css">
-<script>
-  (function () {
-    var connues = ["fr","en","es","de","it","pt","ro"];
-    var voulues = navigator.languages || [navigator.language || ''];
-    var langue = 'en';
-    for (var i = 0; i < voulues.length; i++) {
-      var code = String(voulues[i]).slice(0, 2).toLowerCase();
-      if (connues.indexOf(code) >= 0) { langue = code; break; }
-    }
-    location.replace(langue + '/index.html' + location.hash);
-  })();
-</script>
 </head>
 <body>
-<main class="choix">
-  <img src="icon.png" alt="" width="96" height="96">
-  <h1>Garanto</h1>
-  <ul><li><a href="fr/index.html" lang="fr">Français</a></li><li><a href="en/index.html" lang="en">English</a></li><li><a href="es/index.html" lang="es">Español</a></li><li><a href="de/index.html" lang="de">Deutsch</a></li><li><a href="it/index.html" lang="it">Italiano</a></li><li><a href="pt/index.html" lang="pt">Português</a></li><li><a href="ro/index.html" lang="ro">Română</a></li></ul>
+<div class="ouverture">
+<header class="barre">
+  <a class="marque" href="index.html"><svg class="logo" viewBox="18.5 17.1 165.8 165.8" aria-hidden="true"><path d="M25.2 68.7L25.9 70.2L26.5 71.7L27.1 73.3L28.0 76.4L28.3 78.0L28.6 79.7L28.7 81.3L28.8 83.0L28.8 84.6L28.7 89.8L28.8 93.4L29.0 96.1L29.3 98.1L29.7 100.8L30.1 102.8L30.8 105.5L31.4 107.5L32.3 110.2L33.0 112.2L34.1 114.9L35.0 116.7L36.3 119.4L37.3 121.3L39.1 124.2L41.0 127.1L42.8 129.6L44.9 132.3L46.3 134.0L48.7 136.6L51.1 139.1L53.5 141.3L55.1 142.8L57.9 145.1L60.7 147.2L63.4 149.1L66.5 151.1L69.6 152.9L72.8 154.6L74.8 155.6L77.8 156.9L81.1 158.3L83.1 159.1L86.2 160.1L89.6 161.1L91.7 161.7L94.9 162.4L98.4 163.0L101.9 163.5L104.0 163.7L107.1 164.0L110.6 164.1L112.7 164.1L115.7 164.0L119.1 163.7L121.2 163.4L125.7 162.7L129.4 161.9L133.7 160.6L137.1 159.3L141.1 157.6L143.9 156.1L147.0 154.3L150.6 151.9L153.4 150.4L154.9 149.7L157.9 148.5L161.0 147.7L164.2 147.1L167.4 146.8L170.7 146.8L172.2 146.6L173.5 146.2L175.1 145.4L175.9 144.9L176.7 144.2L177.4 143.5L177.9 142.9L178.4 142.1L178.7 141.5L179.3 139.9L179.6 138.4L179.6 136.7L179.4 135.2L179.0 134.0L178.5 132.7L178.0 131.9L176.7 130.0L175.9 128.6L174.4 125.6L173.7 124.1L172.6 121.0L171.9 117.8L171.5 114.6L171.3 112.9L171.3 108.2L171.1 105.5L170.8 102.3L170.3 99.2L169.6 96.0L168.6 92.5L167.6 89.4L166.3 86.1L165.8 85.6L165.4 85.5L165.0 85.4L164.6 85.4L163.3 85.8L162.2 85.9L160.0 86.1L157.8 85.9L155.6 85.5L153.5 84.8L152.0 84.1L150.1 82.9L149.2 82.2L148.0 81.2L147.7 81.0L147.3 80.9L146.6 81.0L145.2 81.6L143.6 82.2L142.0 82.6L140.9 82.7L139.8 82.9L138.1 82.9L137.0 82.8L135.4 82.6L133.2 82.0L131.2 81.1L129.3 80.0L127.9 79.0L126.3 77.5L125.2 76.3L124.2 74.9L123.2 72.9L122.6 71.4L122.1 69.7L121.8 67.6L121.7 65.4L121.6 65.0L121.4 64.7L120.9 64.2L119.0 63.4L117.5 62.6L116.1 61.6L114.9 60.6L113.7 59.4L112.7 58.1L111.8 56.6L111.0 55.2L110.4 53.6L109.9 52.0L109.6 50.4L109.5 48.7L109.6 46.5L109.8 44.8L110.2 43.2L110.6 42.2L111.1 40.9L111.2 40.5L111.2 40.0L111.0 39.6L110.7 39.2L110.3 38.9L108.3 38.3L105.1 37.6L101.6 37.0L99.5 36.7L96.4 36.3L92.9 36.0L90.8 35.9L87.7 35.9L84.3 36.0L82.2 36.2L79.2 36.5L75.9 37.0L73.8 37.4L70.6 38.1L67.9 38.9L65.9 39.6L63.3 40.5L60.3 41.7L58.5 42.6L56.1 43.9L54.3 44.9L52.1 46.3L50.4 47.4L47.5 49.6L46.1 50.5L44.7 51.4L41.7 52.8L40.2 53.5L38.7 54.0L37.1 54.5L35.5 54.9L33.8 55.2L32.2 55.5L29.8 55.7L28.8 55.9L27.4 56.4L26.2 57.2L25.6 57.7L25.0 58.2L24.2 59.4L23.9 60.1L23.6 60.8L23.4 61.6L23.3 62.4L23.2 63.2L23.3 63.9L23.6 65.4L24.0 66.5Z"/></svg>Lemonbyte</a>
+  <nav><a href="index.html#applications">Applications</a><a href="index.html#donnees">Vos données</a></nav>
+</header>
+<section class="hero">
+  <div>
+    <h1>Des applications utiles qui ne collectent pas vos données</h1>
+    <p>Lemonbyte crée des applications pour téléphone. Chacune règle un problème du quotidien, et ce que vous y écrivez reste chez vous.</p>
+    <a class="bouton" href="#applications">Voir les applications</a>
+  </div>
+  <svg class="tranche" viewBox="0 0 200 200" aria-hidden="true"><circle class="zeste" cx="100" cy="100" r="99"/><circle class="blanc" cx="100" cy="100" r="90"/><path class="q0" d="M105.0 88.0L108.7 20.1A68 68 0 0 1 150.3 37.3Z"/><path class="q1" d="M112.0 95.0L162.7 49.7A68 68 0 0 1 179.9 91.3Z"/><path class="q0" d="M112.0 105.0L179.9 108.7A68 68 0 0 1 162.7 150.3Z"/><path class="q0" d="M105.0 112.0L150.3 162.7A68 68 0 0 1 108.7 179.9Z"/><path class="q1" d="M95.0 112.0L91.3 179.9A68 68 0 0 1 49.7 162.7Z"/><path class="q1" d="M88.0 105.0L37.3 150.3A68 68 0 0 1 20.1 108.7Z"/><path class="q0" d="M88.0 95.0L20.1 91.3A68 68 0 0 1 37.3 49.7Z"/><path class="q0" d="M95.0 88.0L49.7 37.3A68 68 0 0 1 91.3 20.1Z"/></svg>
+</section>
+</div>
+<main>
+<!--
+  Une app = un <article class="app">. Pour en ajouter une : copier un bloc, changer les textes,
+  l’icône, la capture, les liens et la couleur (--app et --fond-app).
+  Quand l’app est sur l’App Store, remplacer <span class="bientot">…</span> par :
+  <a class="bouton" href="https://apps.apple.com/fr/app/…">Voir sur l’App Store</a>
+-->
+<div id="applications">
+<article class="app" style="--app:#0052c4;--fond-app:#dfeaff">
+  <div class="app-texte">
+    <h2><img src="garanto/icon.png" alt="" width="64" height="64">Garanto</h2>
+    <p class="accroche">Vos tickets et vos garanties, toujours à portée de main.</p>
+    <ul>
+      <li>Photographiez un ticket : l’application remplit les champs pour vous.</li>
+      <li>Voyez combien de temps chaque achat reste couvert.</li>
+      <li>Recevez un rappel avant la fin d’une garantie.</li>
+    </ul>
+    <p class="action"><span class="bientot">Bientôt sur l’App Store</span></p>
+    <nav class="liens" aria-label="Pages de Garanto"><a href="garanto/index.html">Découvrir Garanto</a><a href="garanto/assistance.html">Assistance</a><a href="garanto/confidentialite.html">Confidentialité</a><a href="garanto/conditions.html">Conditions d’utilisation</a></nav>
+  </div>
+  <div class="ecran"><img src="images/garanto.webp" alt="Écran de Garanto : cinq achats encore couverts, avec le nombre de mois restants pour chacun." width="780" height="1600" loading="lazy"></div>
+</article>
+<article class="app" style="--app:#1b5a42;--fond-app:#d9e8df">
+  <div class="app-texte">
+    <h2><img src="renovcalc/icon.png" alt="" width="64" height="64">RenovCalc</h2>
+    <p class="accroche">Combien acheter pour vos travaux, et combien payer à la caisse.</p>
+    <ul>
+      <li>Entrez les mesures de la pièce, avec ses portes et ses fenêtres.</li>
+      <li>Obtenez le nombre de pots, de paquets et de barres à acheter.</li>
+      <li>Suivez votre budget et cochez vos achats en magasin.</li>
+    </ul>
+    <p class="action"><span class="bientot">En préparation</span></p>
+    <nav class="liens" aria-label="Pages de RenovCalc"><a href="renovcalc/confidentialite.html">Confidentialité</a></nav>
+  </div>
+  <div class="ecran"><img src="images/renovcalc.webp" alt="Écran de RenovCalc : les travaux d’un salon, avec peinture, parquet et plinthes, pour un budget de 817,52 €." width="780" height="1600" loading="lazy"></div>
+</article>
+</div>
+<section class="donnees" id="donnees">
+  <h2>Où vont vos données ? Nulle part.</h2>
+  <div>
+    <p>Lemonbyte n’a pas de serveur qui stocke ce que vous écrivez dans ses applications. Tout est enregistré sur votre téléphone.</p>
+    <dl>
+      <dt>Pas de compte</dt>
+      <dd>Vous ouvrez l’application et vous l’utilisez. Aucun nom, aucune adresse e-mail à donner.</dd>
+      <dt>Pas de publicité, pas de suivi</dt>
+      <dd>Aucun outil ne mesure ce que vous faites dans les applications.</dd>
+      <dt>C’est vous qui partagez</dt>
+      <dd>Un fichier ne quitte l’application que si vous choisissez de l’exporter ou de l’envoyer.</dd>
+    </dl>
+    <p>Chaque application a sa propre politique de confidentialité, avec tous les détails.</p>
+  </div>
+</section>
 </main>
+<footer>
+  <p>Lemonbyte</p>
+  <nav><a href="index.html">Accueil</a><a href="mentions-legales.html">Mentions légales</a></nav>
+</footer>
 </body>
 </html>
