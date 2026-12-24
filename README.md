@@ -10,6 +10,8 @@ de l'éditeur (fichier `CNAME`).
   y mettre le nom de l'entrepreneur, le SIRET, l'adresse et le téléphone.
 - `renovcalc/confidentialite.html` : mêmes textes que `src/app/confidentialite.tsx` dans le dépôt
   de RenovCalc. Les changer ensemble.
+- `sitemap.xml` et `robots.txt` : pour les moteurs de recherche. Ajouter chaque nouvelle page à
+  `sitemap.xml`.
 - `images/` : captures des apps, avec des achats et des prix d'exemple.
 - `polices/` : Bricolage Grotesque (licence SIL OFL), servie par le site, sans Google Fonts.
 - `garanto/` : les pages de Garanto. **Ne pas modifier à la main** : elles sont produites par
