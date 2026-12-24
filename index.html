@@ -3,41 +3,84 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lemonbyte · Nos applications</title>
-<meta name="description" content="Toutes nos applications pour iPhone, avec leurs liens vers l’App Store, l’assistance et la confidentialité.">
-<meta name="color-scheme" content="light dark">
-<link rel="icon" href="favicon.png">
+<title>Lemonbyte, des applications qui ne collectent pas vos données</title>
+<meta name="description" content="Lemonbyte crée des applications simples pour le quotidien. Sans compte, sans publicité, et vos données restent sur votre téléphone.">
+<meta name="theme-color" content="#ffdd2e">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <p class="marque">Lemonbyte</p>
-  <h1>Nos applications</h1>
-  <p class="intro">Des applications simples, sans publicité, qui gardent vos données sur votre téléphone.</p>
+<div class="ouverture">
+<header class="barre">
+  <a class="marque" href="index.html"><svg class="logo" viewBox="0 0 200 200" aria-hidden="true"><circle class="zeste" cx="100" cy="100" r="99"/><circle class="blanc" cx="100" cy="100" r="90"/><path class="q0" d="M105.0 88.0L108.7 20.1A68 68 0 0 1 150.3 37.3Z"/><path class="q1" d="M112.0 95.0L162.7 49.7A68 68 0 0 1 179.9 91.3Z"/><path class="q0" d="M112.0 105.0L179.9 108.7A68 68 0 0 1 162.7 150.3Z"/><path class="q0" d="M105.0 112.0L150.3 162.7A68 68 0 0 1 108.7 179.9Z"/><path class="q1" d="M95.0 112.0L91.3 179.9A68 68 0 0 1 49.7 162.7Z"/><path class="q1" d="M88.0 105.0L37.3 150.3A68 68 0 0 1 20.1 108.7Z"/><path class="q0" d="M88.0 95.0L20.1 91.3A68 68 0 0 1 37.3 49.7Z"/><path class="q0" d="M95.0 88.0L49.7 37.3A68 68 0 0 1 91.3 20.1Z"/></svg>Lemonbyte</a>
+  <nav><a href="index.html#applications">Applications</a><a href="index.html#donnees">Vos données</a></nav>
 </header>
+<section class="hero">
+  <div>
+    <h1>Des applications utiles qui ne collectent pas vos données</h1>
+    <p>Lemonbyte crée des applications pour téléphone. Chacune règle un problème du quotidien, et ce que vous y écrivez reste chez vous.</p>
+    <a class="bouton" href="#applications">Voir les applications</a>
+  </div>
+  <svg class="tranche" viewBox="0 0 200 200" aria-hidden="true"><circle class="zeste" cx="100" cy="100" r="99"/><circle class="blanc" cx="100" cy="100" r="90"/><path class="q0" d="M105.0 88.0L108.7 20.1A68 68 0 0 1 150.3 37.3Z"/><path class="q1" d="M112.0 95.0L162.7 49.7A68 68 0 0 1 179.9 91.3Z"/><path class="q0" d="M112.0 105.0L179.9 108.7A68 68 0 0 1 162.7 150.3Z"/><path class="q0" d="M105.0 112.0L150.3 162.7A68 68 0 0 1 108.7 179.9Z"/><path class="q1" d="M95.0 112.0L91.3 179.9A68 68 0 0 1 49.7 162.7Z"/><path class="q1" d="M88.0 105.0L37.3 150.3A68 68 0 0 1 20.1 108.7Z"/><path class="q0" d="M88.0 95.0L20.1 91.3A68 68 0 0 1 37.3 49.7Z"/><path class="q0" d="M95.0 88.0L49.7 37.3A68 68 0 0 1 91.3 20.1Z"/></svg>
+</section>
+</div>
 <main>
 <!--
-  Une app = un <li class="app">. Pour en ajouter une : copier le bloc de Garanto, changer
-  le nom, la phrase, l’icône et les liens. Quand l’app est sur l’App Store, remplacer
-  <span class="bientot">…</span> par :
+  Une app = un <article class="app">. Pour en ajouter une : copier un bloc, changer les textes,
+  l’icône, la capture, les liens et la couleur (--app et --fond-app).
+  Quand l’app est sur l’App Store, remplacer <span class="bientot">…</span> par :
   <a class="bouton" href="https://apps.apple.com/fr/app/…">Voir sur l’App Store</a>
 -->
-<ul class="apps">
-  <li class="app">
-    <img src="garanto/icon.png" alt="" width="72" height="72">
-    <h2><a href="garanto/fr/index.html">Garanto</a></h2>
-    <p>Vos tickets et vos garanties, toujours à portée de main.</p>
-    <div class="liens">
-      <span class="bientot">Bientôt sur l’App Store</span>
-      <a href="garanto/assistance.html">Assistance</a>
-      <a href="garanto/confidentialite.html">Confidentialité</a>
-      <a href="garanto/conditions.html">Conditions</a>
-    </div>
-  </li>
-</ul>
+<div id="applications">
+<article class="app" style="--app:#0052c4;--fond-app:#dfeaff">
+  <div class="app-texte">
+    <h2><img src="garanto/icon.png" alt="" width="64" height="64">Garanto</h2>
+    <p class="accroche">Vos tickets et vos garanties, toujours à portée de main.</p>
+    <ul>
+      <li>Photographiez un ticket : l’application remplit les champs pour vous.</li>
+      <li>Voyez combien de temps chaque achat reste couvert.</li>
+      <li>Recevez un rappel avant la fin d’une garantie.</li>
+    </ul>
+    <p class="action"><span class="bientot">Bientôt sur l’App Store</span></p>
+    <nav class="liens" aria-label="Pages de Garanto"><a href="garanto/index.html">Découvrir Garanto</a><a href="garanto/assistance.html">Assistance</a><a href="garanto/confidentialite.html">Confidentialité</a><a href="garanto/conditions.html">Conditions d’utilisation</a></nav>
+  </div>
+  <div class="ecran"><img src="images/garanto.webp" alt="Écran de Garanto : cinq achats encore couverts, avec le nombre de mois restants pour chacun." width="780" height="1600" loading="lazy"></div>
+</article>
+<article class="app" style="--app:#1b5a42;--fond-app:#d9e8df">
+  <div class="app-texte">
+    <h2><img src="renovcalc/icon.png" alt="" width="64" height="64">RenovCalc</h2>
+    <p class="accroche">Combien acheter pour vos travaux, et combien payer à la caisse.</p>
+    <ul>
+      <li>Entrez les mesures de la pièce, avec ses portes et ses fenêtres.</li>
+      <li>Obtenez le nombre de pots, de paquets et de barres à acheter.</li>
+      <li>Suivez votre budget et cochez vos achats en magasin.</li>
+    </ul>
+    <p class="action"><span class="bientot">En préparation</span></p>
+    <nav class="liens" aria-label="Pages de RenovCalc"><a href="renovcalc/confidentialite.html">Confidentialité</a></nav>
+  </div>
+  <div class="ecran"><img src="images/renovcalc.webp" alt="Écran de RenovCalc : les travaux d’un salon, avec peinture, parquet et plinthes, pour un budget de 817,52 €." width="780" height="1600" loading="lazy"></div>
+</article>
+</div>
+<section class="donnees" id="donnees">
+  <h2>Où vont vos données ? Nulle part.</h2>
+  <div>
+    <p>Lemonbyte n’a pas de serveur qui stocke ce que vous écrivez dans ses applications. Tout est enregistré sur votre téléphone.</p>
+    <dl>
+      <dt>Pas de compte</dt>
+      <dd>Vous ouvrez l’application et vous l’utilisez. Aucun nom, aucune adresse e-mail à donner.</dd>
+      <dt>Pas de publicité, pas de suivi</dt>
+      <dd>Aucun outil ne mesure ce que vous faites dans les applications.</dd>
+      <dt>C’est vous qui partagez</dt>
+      <dd>Un fichier ne quitte l’application que si vous choisissez de l’exporter ou de l’envoyer.</dd>
+    </dl>
+    <p>Chaque application a sa propre politique de confidentialité, avec tous les détails.</p>
+  </div>
+</section>
 </main>
 <footer>
-  <nav><a href="mentions-legales.html">Mentions légales</a></nav>
+  <p>Lemonbyte</p>
+  <nav><a href="index.html">Accueil</a><a href="mentions-legales.html">Mentions légales</a></nav>
 </footer>
 </body>
 </html>

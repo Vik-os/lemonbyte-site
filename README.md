@@ -4,9 +4,14 @@ Site public qui liste toutes les applications, avec pour chacune son lien App St
 assistance et sa politique de confidentialité. Publié avec GitHub Pages, sur le nom de domaine
 de l'éditeur (fichier `CNAME`).
 
-- `index.html` : la liste des apps. Écrit à la main. Le commentaire en haut de la liste dit
-  comment ajouter une app ou mettre son lien App Store.
-- `mentions-legales.html` : obligatoire pour un site professionnel. Écrit à la main.
+- `index.html` : la présentation et la vitrine des apps. Écrit à la main. Le commentaire en haut
+  de la vitrine dit comment ajouter une app ou mettre son lien App Store.
+- `mentions-legales.html` : obligatoire pour un site professionnel. Écrit à la main. Il reste à
+  y mettre le nom de l'entrepreneur, le SIRET, l'adresse et le téléphone.
+- `renovcalc/confidentialite.html` : mêmes textes que `src/app/confidentialite.tsx` dans le dépôt
+  de RenovCalc. Les changer ensemble.
+- `images/` : captures des apps, avec des achats et des prix d'exemple.
+- `polices/` : Bricolage Grotesque (licence SIL OFL), servie par le site, sans Google Fonts.
 - `garanto/` : les pages de Garanto. **Ne pas modifier à la main** : elles sont produites par
   `site/generer.ts` dans le dépôt de l'application, à partir des mêmes textes que l'app :
 
