@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Page My Day</title>
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css?v=2">
+<script>
+(function () {
+  var connues = ["fr","en","es","de","pt","ro"];
+  var langue = (navigator.languages || [navigator.language || ''])
+    .map(function (x) { return String(x).slice(0, 2).toLowerCase(); })
+    .filter(function (x) { return connues.indexOf(x) >= 0; })[0] || 'en';
+  location.replace(langue + '/conditions.html' + location.hash);
+})();
+</script>
+</head>
+<body>
+<header>
+<p class="app"><img src="icon.png" alt="" width="40" height="40">Page My Day</p>
+</header>
+<main>
+<ul class="langues">
+<li><a href="fr/conditions.html" lang="fr">Français</a></li>
+<li><a href="en/conditions.html" lang="en">English</a></li>
+<li><a href="es/conditions.html" lang="es">Español</a></li>
+<li><a href="de/conditions.html" lang="de">Deutsch</a></li>
+<li><a href="pt/conditions.html" lang="pt">Português</a></li>
+<li><a href="ro/conditions.html" lang="ro">Română</a></li>
+</ul>
+</main>
+</body>
+</html>
