@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#ffdd2e">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <link rel="canonical" href="https://lemonbyte.fr/">
 <link rel="apple-touch-icon" href="images/logo.png">
 <meta property="og:type" content="website">
@@ -74,7 +74,6 @@
   <a class="bouton" href="https://apps.apple.com/fr/app/…">Voir sur l’App Store</a>
 -->
 <div id="applications">
-<div class="reglage"><label><input type="checkbox" id="sombre" autocomplete="off">Voir les apps en thème sombre</label></div>
 <article class="app" style="--app:#0052c4;--fond-app:#dfeaff">
   <div class="app-texte">
     <h2><img src="garanzo/icon.png" alt="" width="64" height="64">Garanzo</h2>
@@ -87,7 +86,10 @@
     <p class="action"><span class="bientot">Bientôt sur l’App Store</span></p>
     <nav class="liens" aria-label="Pages de Garanzo"><a href="garanzo/fr/index.html">Découvrir Garanzo</a><a href="garanzo/fr/assistance.html">Assistance</a><a href="garanzo/fr/confidentialite.html">Confidentialité</a><a href="garanzo/fr/conditions.html">Conditions d’utilisation</a></nav>
   </div>
-  <div class="ecran"><img class="clair" src="images/garanzo.webp" alt="Écran de Garanzo : cinq achats encore couverts, avec le nombre de mois restants pour chacun." width="780" height="1600" loading="lazy"><img class="sombre" src="images/garanzo-sombre.webp" alt="Écran de Garanzo : cinq achats encore couverts, avec le nombre de mois restants pour chacun. Thème sombre." width="780" height="1600" loading="lazy"></div>
+  <div class="scene">
+    <label class="theme">Thème sombre<input type="checkbox" role="switch" autocomplete="off"></label>
+    <div class="ecran"><img class="clair" src="images/garanzo.webp" alt="Écran de Garanzo : cinq achats encore couverts, avec le nombre de mois restants pour chacun." width="780" height="1600" loading="lazy"><img class="sombre" src="images/garanzo-sombre.webp" alt="Écran de Garanzo : cinq achats encore couverts, avec le nombre de mois restants pour chacun. Thème sombre." width="780" height="1600" loading="lazy"></div>
+  </div>
 </article>
 <article class="app" style="--app:#1b5a42;--fond-app:#d9e8df">
   <div class="app-texte">
@@ -101,7 +103,10 @@
     <p class="action"><span class="bientot">En préparation</span></p>
     <nav class="liens" aria-label="Pages de RenovCalc"><a href="renovcalc/assistance.html">Assistance</a><a href="renovcalc/confidentialite.html">Confidentialité</a></nav>
   </div>
-  <div class="ecran"><img class="clair" src="images/renovcalc.webp" alt="Écran de RenovCalc : les travaux d’un salon, avec peinture, parquet et plinthes, pour un budget de 817,52 €." width="780" height="1600" loading="lazy"><img class="sombre" src="images/renovcalc-sombre.webp" alt="Écran de RenovCalc : les travaux d’un salon, avec peinture, parquet et plinthes, pour un budget de 817,52 €. Thème sombre." width="780" height="1600" loading="lazy"></div>
+  <div class="scene">
+    <label class="theme">Thème sombre<input type="checkbox" role="switch" autocomplete="off"></label>
+    <div class="ecran"><img class="clair" src="images/renovcalc.webp" alt="Écran de RenovCalc : les travaux d’un salon, avec peinture, parquet et plinthes, pour un budget de 817,52 €." width="780" height="1600" loading="lazy"><img class="sombre" src="images/renovcalc-sombre.webp" alt="Écran de RenovCalc : les travaux d’un salon, avec peinture, parquet et plinthes, pour un budget de 817,52 €. Thème sombre." width="780" height="1600" loading="lazy"></div>
+  </div>
 </article>
 <article class="app" style="--app:#a8243a;--fond-app:#ffe1e2">
   <div class="app-texte">
@@ -115,7 +120,10 @@
     <p class="action"><span class="bientot">En préparation</span></p>
     <nav class="liens" aria-label="Pages de Page My Day"><a href="pagemyday/fr/assistance.html">Assistance</a><a href="pagemyday/fr/confidentialite.html">Confidentialité</a></nav>
   </div>
-  <div class="ecran"><img class="clair" src="images/pagemyday.webp" alt="Écran de Page My Day : le mois de décembre, avec les événements de plusieurs calendriers, chacun dans sa couleur." width="780" height="1600" loading="lazy"><img class="sombre" src="images/pagemyday-sombre.webp" alt="Écran de Page My Day : le mois de décembre, avec les événements de plusieurs calendriers, chacun dans sa couleur. Thème sombre." width="780" height="1600" loading="lazy"></div>
+  <div class="scene">
+    <label class="theme">Thème sombre<input type="checkbox" role="switch" autocomplete="off"></label>
+    <div class="ecran"><img class="clair" src="images/pagemyday.webp" alt="Écran de Page My Day : le mois de décembre, avec les événements de plusieurs calendriers, chacun dans sa couleur." width="780" height="1600" loading="lazy"><img class="sombre" src="images/pagemyday-sombre.webp" alt="Écran de Page My Day : le mois de décembre, avec les événements de plusieurs calendriers, chacun dans sa couleur. Thème sombre." width="780" height="1600" loading="lazy"></div>
+  </div>
 </article>
 </div>
 <section class="donnees" id="donnees">
@@ -138,5 +146,12 @@
   <p>LemonByte</p>
   <nav><a href="index.html">Accueil</a><a href="mentions-legales.html">Mentions légales</a></nav>
 </footer>
+<script>
+  // Les trois interrupteurs vont ensemble : en changer un change toutes les apps.
+  const themes = document.querySelectorAll('.theme input');
+  for (const theme of themes) {
+    theme.addEventListener('change', () => themes.forEach((autre) => (autre.checked = theme.checked)));
+  }
+</script>
 </body>
 </html>

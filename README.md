@@ -15,7 +15,7 @@ de l'éditeur (fichier `CNAME`).
   `sitemap.xml`.
 - `images/` : captures des apps, avec des achats, des prix et des événements d'exemple. Chaque app
   en a deux, du même écran : `nom.webp` (thème clair) et `nom-sombre.webp` (thème sombre), montrée
-  quand la case « Voir les apps en thème sombre » est cochée.
+  quand l'interrupteur « Thème sombre » est allumé. `soleil.svg` et `lune.svg` sont ses dessins.
 - `polices/` : Bricolage Grotesque (licence SIL OFL), servie par le site, sans Google Fonts.
 - `garanzo/` : les pages de Garanzo. **Ne pas modifier à la main** : elles sont produites par
   `site/generer.ts` dans le dépôt de l'application, à partir des mêmes textes que l'app :
