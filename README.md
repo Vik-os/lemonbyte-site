@@ -24,3 +24,13 @@ de l'éditeur (fichier `CNAME`).
 
 Adresses à donner à Apple pour Garanzo : `https://lemonbyte.fr/garanzo/confidentialite.html` et
 `https://lemonbyte.fr/garanzo/assistance.html` (elles choisissent la langue du navigateur).
+
+- `pagemyday/` : les pages de Page My Day. **Ne pas modifier à la main** : elles sont produites
+  dans le dépôt de l'application, à partir des mêmes textes que l'app :
+
+  ```sh
+  npm run site -- ../lemonbyte-site/pagemyday
+  ```
+
+Adresses à donner à Apple pour Page My Day : `https://lemonbyte.fr/pagemyday/confidentialite.html`
+et `https://lemonbyte.fr/pagemyday/assistance.html`.
