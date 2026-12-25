@@ -8,6 +8,9 @@ de l'éditeur (fichier `CNAME`).
   de la vitrine dit comment ajouter une app ou mettre son lien App Store.
 - `mentions-legales.html` : obligatoire pour un site professionnel. Écrit à la main. Il reste à
   y mettre le nom de l'entrepreneur, le SIRET, l'adresse et le téléphone.
+- `apps.css` : le style des pages de chaque application, un grand aplat de sa couleur et un motif à
+  elle. Commun à Garanzo, RenovCalc et Page My Day.
+- `renovcalc/index.html` : la présentation. Écrit à la main.
 - `renovcalc/assistance.html` : contact et questions courantes. Écrit à la main.
 - `renovcalc/confidentialite.html` : mêmes textes que `src/app/confidentialite.tsx` dans le dépôt
   de RenovCalc. Les changer ensemble.
@@ -15,7 +18,8 @@ de l'éditeur (fichier `CNAME`).
   `sitemap.xml`.
 - `images/` : captures des apps, avec des achats, des prix et des événements d'exemple. Chaque app
   en a deux, du même écran : `nom.webp` (thème clair) et `nom-sombre.webp` (thème sombre), montrée
-  quand l'interrupteur « Thème sombre » de cette app est allumé. `soleil.svg` et `lune.svg` sont ses dessins.
+  quand l'interrupteur « Thème sombre » de cette app est allumé, et sur la page de l'app
+  si l'appareil du visiteur est en sombre. `soleil.svg` et `lune.svg` sont ses dessins.
 - `polices/` : Bricolage Grotesque (licence SIL OFL), servie par le site, sans Google Fonts.
 - `garanzo/` : les pages de Garanzo. **Ne pas modifier à la main** : elles sont produites par
   `site/generer.ts` dans le dépôt de l'application, à partir des mêmes textes que l'app :

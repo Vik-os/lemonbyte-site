@@ -1,0 +1,348 @@
+/* Les pages de chaque application : un grand aplat de sa couleur, avec un motif à elle.
+   <body class="garanzo">, « renovcalc » ou « pagemyday » choisit les deux.
+   Pour une nouvelle app : ajouter ses couleurs ici, en clair et en sombre, puis son motif. */
+@font-face {
+  font-family: 'Bricolage';
+  src: url('polices/bricolage.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
+.garanzo {
+  --aplat: #0052c4;
+  --accent: #0052c4;
+  --fond: #dfeaff;
+  --texte: #0b1f3f;
+}
+.renovcalc {
+  --aplat: #1b5a42;
+  --accent: #1b5a42;
+  --fond: #d9e8df;
+  --texte: #12291f;
+}
+.pagemyday {
+  --aplat: #a8243a;
+  --accent: #a8243a;
+  --fond: #ffe1e2;
+  --texte: #33121a;
+}
+:root {
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  .garanzo {
+    --accent: #8ab8ff;
+    --fond: #0a1428;
+    --texte: #e8efff;
+  }
+  .renovcalc {
+    --accent: #8fd3b0;
+    --fond: #0c1a14;
+    --texte: #e6f2eb;
+  }
+  .pagemyday {
+    --accent: #ff9aa6;
+    --fond: #200b10;
+    --texte: #ffecee;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  --bord: max(20px, calc((100% - 1080px) / 2));
+  background: var(--fond);
+  color: var(--texte);
+  font:
+    400 18px/1.55 'Bricolage',
+    system-ui,
+    sans-serif;
+  overflow-wrap: break-word;
+}
+h1,
+h2 {
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+a:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+/* L'aplat du haut : le menu, puis le titre ou la présentation. */
+.bande {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 20px var(--bord) 0;
+  background: var(--aplat);
+  color: #fff;
+}
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 32px;
+}
+.marque {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+.marque img {
+  border-radius: 9px;
+}
+.menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 26px;
+}
+.menu li a {
+  display: block;
+  padding: 7px 0;
+  text-decoration: none;
+}
+.menu li a:hover,
+.menu [aria-current] {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
+.menu [aria-current] {
+  font-weight: 700;
+}
+.bande h1 {
+  font-size: clamp(44px, 9vw, 96px);
+  font-weight: 750;
+  line-height: 1.02;
+}
+.titre {
+  padding: 72px 0 60px;
+}
+.titre p {
+  max-width: 34em;
+  margin-top: 16px;
+  font-size: 20px;
+}
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 48px;
+  padding-top: 64px;
+}
+.hero h1 {
+  font-size: clamp(52px, 9vw, 108px);
+}
+.accroche {
+  max-width: 17em;
+  margin: 24px 0 14px;
+  font-size: 31px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+.resume {
+  max-width: 30em;
+}
+.sortie {
+  display: inline-block;
+  margin: 30px 0 72px;
+  padding: 9px 18px;
+  border: 2px solid;
+  border-radius: 999px;
+  font-weight: 600;
+}
+.ecran {
+  display: block;
+  align-self: end;
+  justify-self: center;
+  width: 320px;
+  max-width: 100%;
+  height: 530px;
+  overflow: hidden;
+  border: 10px solid #0c0f0d;
+  border-bottom: 0;
+  border-radius: 48px 48px 0 0;
+  background: #0c0f0d;
+}
+.ecran img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 38px 38px 0 0;
+}
+
+/* Comme sur l'accueil : un écran sombre a un liseré de métal. */
+@media (prefers-color-scheme: dark) {
+  .ecran {
+    padding: 6px 6px 0;
+    border: 4px solid transparent;
+    border-bottom: 0;
+    background:
+      linear-gradient(#0c0f0d, #0c0f0d) padding-box,
+      linear-gradient(115deg, #c3c6cc, #6f737a 22%, #d9dbdf 45%, #62666d 70%, #a9adb4) border-box;
+  }
+}
+
+/* Le motif : l'anneau de Garanzo, l'angle d'une pièce, les jours d'un mois. */
+.bande::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+}
+.garanzo .bande::before {
+  top: -60px;
+  right: -140px;
+  width: 640px;
+  height: 640px;
+  border: 110px solid #ffffff1c;
+  border-top-color: #ffffff40;
+  border-radius: 50%;
+  transform: rotate(45deg);
+}
+.renovcalc .bande::before {
+  top: -60px;
+  right: -60px;
+  width: min(620px, 70%);
+  height: 480px;
+  border: 60px solid #ffffff1c;
+}
+.pagemyday .bande::before {
+  top: 0;
+  right: -30px;
+  width: 610px;
+  height: 480px;
+  background: radial-gradient(circle, #ffffff24 33px, transparent 34px) 0 0 / 110px 110px;
+}
+
+/* Le texte, sur le fond clair. */
+main {
+  padding: 36px var(--bord) 72px;
+}
+.atouts li,
+section {
+  display: grid;
+  gap: 8px 40px;
+  border-bottom: 3px solid var(--accent);
+}
+.atouts li {
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  align-items: baseline;
+  padding: 22px 0;
+  font-size: 22px;
+  line-height: 1.4;
+}
+.atouts b {
+  color: var(--accent);
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+section {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  padding: 34px 0;
+}
+h2 {
+  color: var(--accent);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+section p + p {
+  margin-top: 12px;
+}
+main > p {
+  margin-top: 28px;
+}
+
+footer {
+  padding: 0 var(--bord) 48px;
+}
+footer p,
+.langues {
+  margin-top: 12px;
+}
+.langues {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 22px;
+}
+.langues li > * {
+  display: inline-block;
+  padding: 7px 0;
+}
+.langues [aria-current] {
+  font-weight: 700;
+}
+
+@media (max-width: 760px) {
+  .menu ul {
+    gap: 0 18px;
+  }
+  .titre {
+    padding: 44px 0 40px;
+  }
+  .hero {
+    display: block;
+    padding-top: 36px;
+  }
+  .accroche {
+    margin-top: 18px;
+    font-size: 25px;
+  }
+  .sortie {
+    margin: 24px 0 36px;
+  }
+  .ecran {
+    height: 420px;
+    margin: 0 auto;
+  }
+  .garanzo .bande::before {
+    right: -330px;
+  }
+  .renovcalc .bande::before {
+    right: -120px;
+  }
+  .pagemyday .bande::before {
+    right: -260px;
+  }
+  main {
+    padding-top: 16px;
+  }
+  .atouts li,
+  section {
+    display: block;
+    padding: 24px 0;
+  }
+  .atouts li {
+    font-size: 19px;
+  }
+  .atouts b {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 32px;
+  }
+  h2 {
+    margin-bottom: 12px;
+    font-size: 27px;
+  }
+}

@@ -8,7 +8,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../favicon.png">
 <link rel="apple-touch-icon" href="../icon.png">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../../apps.css">
 <link rel="canonical" href="https://lemonbyte.fr/garanzo/pt/index.html">
 <link rel="alternate" hreflang="fr" href="https://lemonbyte.fr/garanzo/fr/index.html">
 <link rel="alternate" hreflang="en" href="https://lemonbyte.fr/garanzo/en/index.html">
@@ -18,26 +18,36 @@
 <link rel="alternate" hreflang="pt" href="https://lemonbyte.fr/garanzo/pt/index.html">
 <link rel="alternate" hreflang="ro" href="https://lemonbyte.fr/garanzo/ro/index.html">
 </head>
-<body>
-<header>
-  <a class="marque" href="index.html"><img src="../icon.png" alt="" width="28" height="28">Garanzo</a>
-  <nav><a href="assistance.html">Apoio</a></nav>
+<body class="garanzo">
+<header class="bande">
+<div class="menu">
+  <a class="marque" href="index.html"><img src="../icon.png" alt="" width="40" height="40">Garanzo</a>
+  <nav><ul><li><a href="index.html" aria-current="page">Descobrir</a></li><li><a href="assistance.html">Apoio</a></li><li><a href="confidentialite.html">Privacidade</a></li><li><a href="conditions.html">Condições de utilização</a></li></ul></nav>
+</div>
+<div class="hero">
+  <div>
+    <h1>Garanzo</h1>
+    <p class="accroche">Os seus talões e garantias, sempre à mão.</p>
+    <p class="resume">O Garanzo guarda a fotografia dos seus talões, calcula o fim das suas garantias e avisa-o antes de terminarem.</p>
+    <p class="sortie">Em breve na App Store, para iPhone.</p>
+  </div>
+  <picture class="ecran">
+    <source srcset="../../images/garanzo-sombre.webp" media="(prefers-color-scheme: dark)">
+    <img src="../../images/garanzo.webp" alt="Um ecrã do Garanzo: compras ainda cobertas, com os meses que restam para cada uma." width="780" height="1600">
+  </picture>
+</div>
 </header>
 <main>
-<section class="hero">
-  <img src="../icon.png" alt="" width="112" height="112">
-  <h1>Garanzo</h1>
-  <p class="accroche">Os seus talões e garantias, sempre à mão.</p>
-  <p>O Garanzo guarda a fotografia dos seus talões, calcula o fim das suas garantias e avisa-o antes de terminarem.</p>
-</section>
-<ul class="atouts"><li>Fotografe um talão: o Garanzo preenche os campos por si.</li><li>Receba um lembrete antes do fim de uma garantia ou de um prazo de devolução.</li><li>Sem conta nem publicidade: os seus dados ficam no seu telemóvel.</li></ul>
-<p class="bientot">Em breve na App Store, para iPhone.</p>
+<ul class="atouts">
+<li><b>Talões</b> <span>Fotografe um talão: o Garanzo preenche os campos por si.</span></li>
+<li><b>Lembretes</b> <span>Receba um lembrete antes do fim de uma garantia ou de um prazo de devolução.</span></li>
+<li><b>Dados</b> <span>Sem conta nem publicidade: os seus dados ficam no seu telemóvel.</span></li>
+</ul>
 </main>
 <footer>
-  <nav><a href="index.html" aria-current="page">Início</a><a href="assistance.html">Apoio</a><a href="confidentialite.html">Privacidade</a><a href="conditions.html">Condições de utilização</a></nav>
-  <nav class="langues" aria-label="Idioma"><a href="../fr/index.html" hreflang="fr" lang="fr">Français</a><a href="../en/index.html" hreflang="en" lang="en">English</a><a href="../es/index.html" hreflang="es" lang="es">Español</a><a href="../de/index.html" hreflang="de" lang="de">Deutsch</a><a href="../it/index.html" hreflang="it" lang="it">Italiano</a><a href="../pt/index.html" hreflang="pt" lang="pt" aria-current="true">Português</a><a href="../ro/index.html" hreflang="ro" lang="ro">Română</a></nav>
-  <p><a href="https://lemonbyte.fr/">LemonByte</a></p>
+  <nav aria-label="Idioma"><ul class="langues"><li><a href="../fr/index.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../en/index.html" hreflang="en" lang="en">English</a></li><li><a href="../es/index.html" hreflang="es" lang="es">Español</a></li><li><a href="../de/index.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../it/index.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../pt/index.html" hreflang="pt" lang="pt" aria-current="true">Português</a></li><li><a href="../ro/index.html" hreflang="ro" lang="ro">Română</a></li></ul></nav>
   <p><a href="mailto:lemonbyte.app@gmail.com">lemonbyte.app@gmail.com</a></p>
+  <p><a href="https://lemonbyte.fr/">LemonByte</a></p>
 </footer>
 </body>
 </html>
