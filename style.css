@@ -213,7 +213,7 @@ footer {
 .liens a {
   padding: 6px 0;
 }
-/* Le téléphone et son interrupteur, à la couleur de l'app. */
+/* Le téléphone et son interrupteur, à la couleur de l'app. Sans JavaScript : « :has » suit l'interrupteur. */
 .scene {
   align-self: end;
   justify-self: center;
@@ -292,14 +292,14 @@ footer {
   border-radius: 38px 38px 0 0;
 }
 .ecran .sombre,
-#applications:has(.theme :checked) .clair {
+.scene:has(.theme :checked) .clair {
   display: none;
 }
-#applications:has(.theme :checked) .sombre {
+.scene:has(.theme :checked) .sombre {
   display: block;
 }
 /* Un écran sombre se perd dans un cadre noir : le bord devient un liseré de métal. */
-#applications:has(.theme :checked) .ecran {
+.scene:has(.theme :checked) .ecran {
   padding: 6px 6px 0;
   border: 4px solid transparent;
   border-bottom: 0;
