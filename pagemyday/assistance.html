@@ -7,10 +7,12 @@
 <title>Page My Day</title>
 <link rel="icon" href="favicon.png">
 <link rel="stylesheet" href="../apps.css">
+<script src="../langue.js"></script>
 <script>
 (function () {
   var connues = ["fr","en","es","de","it","pt","ro"];
-  var langue = (navigator.languages || [navigator.language || ''])
+  var choisie = window.langueChoisie ? langueChoisie() : null;
+  var langue = [choisie].concat(navigator.languages || [navigator.language || ''])
     .map(function (x) { return String(x).slice(0, 2).toLowerCase(); })
     .filter(function (x) { return connues.indexOf(x) >= 0; })[0] || 'en';
   location.replace(langue + '/assistance.html' + location.hash);

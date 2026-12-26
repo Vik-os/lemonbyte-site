@@ -4,6 +4,16 @@ Site public qui liste toutes les applications, avec pour chacune son lien App St
 assistance et sa politique de confidentialité. Publié avec GitHub Pages, sur le nom de domaine
 de l'éditeur (fichier `CNAME`).
 
+- Le site est en 7 langues. L'accueil, les mentions légales et RenovCalc s'écrivent à la main **en
+  français seulement**. Leurs traductions (`en/`, `es/`, `renovcalc/en/`…) sont produites, ne pas les
+  modifier. Après un changement, traduire la phrase dans `outils/textes.mjs`, puis :
+
+  ```sh
+  node outils/traduire.mjs
+  ```
+
+- Chaque page mène aux pages de sa langue. `langue.js` retient aussi la langue choisie dans le
+  navigateur du visiteur, pour les adresses qui ne la disent pas, comme `lemonbyte.fr`.
 - `index.html` : la présentation et la vitrine des apps. Écrit à la main. Le commentaire en haut
   de la vitrine dit comment ajouter une app ou mettre son lien App Store.
 - `mentions-legales.html` : obligatoire pour un site professionnel. Écrit à la main. Il reste à
