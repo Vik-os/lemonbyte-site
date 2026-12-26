@@ -262,10 +262,12 @@ footer .retour {
 }
 .pagemyday .bande::before {
   top: 0;
-  right: -30px;
-  width: 610px;
-  height: 480px;
-  background: radial-gradient(circle, #ffffff24 33px, transparent 34px) 0 0 / 110px 110px;
+  right: 0;
+  bottom: 0;
+  width: 550px;
+  /* « round » ajuste l'écart pour finir sur une rangée entière, quelle que soit la hauteur. */
+  background: radial-gradient(circle, #ffffff24 33px, transparent 34px) 0 0 / 110px 110px repeat
+    round;
 }
 
 /* Le texte, sur le fond clair. */
@@ -358,7 +360,7 @@ footer p,
     right: -120px;
   }
   .pagemyday .bande::before {
-    right: -260px;
+    right: -220px;
   }
   main {
     padding-top: 16px;
