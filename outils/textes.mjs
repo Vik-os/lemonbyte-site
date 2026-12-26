@@ -156,12 +156,12 @@ export const TEXTES = {
   'Pages de RenovCalc': ['RenovCalc pages', 'Páginas de RenovCalc', 'Seiten von RenovCalc', 'Pagine di RenovCalc', 'Páginas do RenovCalc', 'Paginile RenovCalc'],
   'Découvrir RenovCalc': ['Discover RenovCalc', 'Descubrir RenovCalc', 'RenovCalc entdecken', 'Scopri RenovCalc', 'Descobrir o RenovCalc', 'Descoperiți RenovCalc'],
   'Écran de RenovCalc : les travaux d’un salon, avec peinture, parquet et plinthes, pour un budget de 817,52 €.': [
-    'A RenovCalc screen: a living room project, with paint, flooring and skirting boards, for a budget of €817.52.',
+    'A RenovCalc screen: a living room project, with paint, flooring and skirting boards, for a budget of £817.52.',
     'Pantalla de RenovCalc: las obras de un salón, con pintura, parqué y rodapiés, por un presupuesto de 817,52 €.',
     'Bildschirm von RenovCalc: die Renovierung eines Wohnzimmers mit Farbe, Parkett und Sockelleisten, für ein Budget von 817,52 €.',
     'Schermata di RenovCalc: i lavori di un soggiorno, con pittura, parquet e battiscopa, per un budget di 817,52 €.',
     'Ecrã do RenovCalc: as obras de uma sala, com tinta, soalho e rodapés, para um orçamento de 817,52 €.',
-    'Ecran RenovCalc: lucrările dintr-un living, cu vopsea, parchet și plinte, pentru un buget de 817,52 €.',
+    'Ecran RenovCalc: lucrările dintr-un living, cu vopsea, parchet și plinte, pentru un buget de 817,52 lei.',
   ],
   'Un calendrier où chaque jour a sa page.': [
     'A calendar where every day has its page.',
@@ -306,7 +306,7 @@ export const TEXTES = {
   ],
   'liste des applications': ['list of apps', 'lista de aplicaciones', 'Liste der Apps', 'lista delle applicazioni', 'lista de aplicações', 'lista aplicațiilor'],
 
-  // RenovCalc : l'app est en français, ses boutons gardent donc leur nom, suivi de son sens.
+  // RenovCalc : les boutons cités portent le nom qu'ils ont dans l'app (`src/textes/` de son dépôt).
   'RenovCalc : combien acheter pour vos travaux, et combien payer': [
     'RenovCalc: how much to buy for your home project, and how much to pay',
     'RenovCalc: cuánto comprar para sus obras y cuánto pagar',
@@ -420,12 +420,12 @@ export const TEXTES = {
   ],
   'Comment repartir de zéro ?': ['How do I start again from scratch?', '¿Cómo empiezo de cero?', 'Wie fange ich von vorn an?', 'Come ricomincio da zero?', 'Como recomeço do zero?', 'Cum o iau de la zero?'],
   'Ouvrez « Budget », puis touchez « Recommencer ». L’estimation en cours est effacée, et nous ne pouvons pas la récupérer.': [
-    'Open “Budget”, then tap “Recommencer” (Start over). The current estimate is erased, and we cannot recover it.',
-    'Abra «Budget» (Presupuesto) y toque «Recommencer» (Empezar de nuevo). La estimación en curso se borra y no podemos recuperarla.',
-    'Öffnen Sie „Budget“ und tippen Sie auf „Recommencer“ (Neu beginnen). Die aktuelle Schätzung wird gelöscht, und wir können sie nicht wiederherstellen.',
-    'Apra «Budget», poi tocchi «Recommencer» (Ricomincia). La stima in corso viene cancellata, e non possiamo recuperarla.',
-    'Abra «Budget» (Orçamento) e toque em «Recommencer» (Recomeçar). A estimativa em curso é apagada e não a podemos recuperar.',
-    'Deschideți „Budget” (Buget), apoi atingeți „Recommencer” (Reîncepeți). Estimarea curentă este ștearsă și nu o putem recupera.',
+    'Open “Budget”, then tap “Start over”. The current estimate is erased, and we cannot recover it.',
+    'Abra «Presupuesto» y toque «Empezar de nuevo». La estimación en curso se borra y no podemos recuperarla.',
+    'Öffnen Sie „Budget“ und tippen Sie auf „Neu beginnen“. Die aktuelle Schätzung wird gelöscht, und wir können sie nicht wiederherstellen.',
+    'Apra «Budget», poi tocchi «Ricomincia». La stima in corso viene cancellata, e non possiamo recuperarla.',
+    'Abra «Orçamento» e toque em «Recomeçar». A estimativa em curso é apagada e não a podemos recuperar.',
+    'Deschideți „Buget”, apoi atingeți „Reîncepeți”. Estimarea curentă este ștearsă și nu o putem recupera.',
   ],
   'Confidentialité de RenovCalc': ['RenovCalc privacy', 'Privacidad de RenovCalc', 'Datenschutz bei RenovCalc', 'Privacy di RenovCalc', 'Privacidade do RenovCalc', 'Confidențialitate RenovCalc'],
   'Ce que RenovCalc fait de vos données : tout reste sur votre téléphone.': [
@@ -438,12 +438,12 @@ export const TEXTES = {
   ],
   'Tout reste sur votre téléphone': ['Everything stays on your phone', 'Todo se queda en su teléfono', 'Alles bleibt auf Ihrem Telefon', 'Tutto resta sul suo telefono', 'Tudo fica no seu telemóvel', 'Totul rămâne pe telefonul dumneavoastră'],
   'L’estimation en cours est enregistrée dans l’espace privé de l’app, pour la retrouver si elle se ferme. Une seule est gardée. « Recommencer » l’efface, tout comme supprimer l’app.': [
-    'The current estimate is saved in the app’s private storage, so you can find it again if the app closes. Only one is kept. “Recommencer” (Start over) erases it, and so does deleting the app.',
-    'La estimación en curso se guarda en el espacio privado de la app, para encontrarla si esta se cierra. Solo se guarda una. «Recommencer» (Empezar de nuevo) la borra, igual que eliminar la app.',
-    'Die aktuelle Schätzung wird im privaten Speicher der App abgelegt, damit Sie sie wiederfinden, wenn die App geschlossen wird. Es wird nur eine aufbewahrt. „Recommencer“ (Neu beginnen) löscht sie, ebenso das Löschen der App.',
-    'La stima in corso è salvata nello spazio privato dell’app, per ritrovarla se l’app si chiude. Ne viene conservata una sola. «Recommencer» (Ricomincia) la cancella, come anche eliminare l’app.',
-    'A estimativa em curso fica guardada no espaço privado da app, para a voltar a encontrar se esta se fechar. Só uma é guardada. «Recommencer» (Recomeçar) apaga-a, tal como eliminar a app.',
-    'Estimarea curentă este salvată în spațiul privat al aplicației, ca să o regăsiți dacă aceasta se închide. Se păstrează una singură. „Recommencer” (Reîncepeți) o șterge, la fel ca ștergerea aplicației.',
+    'The current estimate is saved in the app’s private storage, so you can find it again if the app closes. Only one is kept. “Start over” erases it, and so does deleting the app.',
+    'La estimación en curso se guarda en el espacio privado de la app, para encontrarla si esta se cierra. Solo se guarda una. «Empezar de nuevo» la borra, igual que eliminar la app.',
+    'Die aktuelle Schätzung wird im privaten Speicher der App abgelegt, damit Sie sie wiederfinden, wenn die App geschlossen wird. Es wird nur eine aufbewahrt. „Neu beginnen“ löscht sie, ebenso das Löschen der App.',
+    'La stima in corso è salvata nello spazio privato dell’app, per ritrovarla se l’app si chiude. Ne viene conservata una sola. «Ricomincia» la cancella, come anche eliminare l’app.',
+    'A estimativa em curso fica guardada no espaço privado da app, para a voltar a encontrar se esta se fechar. Só uma é guardada. «Recomeçar» apaga-a, tal como eliminar a app.',
+    'Estimarea curentă este salvată în spațiul privat al aplicației, ca să o regăsiți dacă aceasta se închide. Se păstrează una singură. „Reîncepeți” o șterge, la fel ca ștergerea aplicației.',
   ],
   'Aucun compte, aucun suivi': ['No account, no tracking', 'Sin cuenta, sin seguimiento', 'Kein Konto, kein Tracking', 'Nessun account, nessun tracciamento', 'Sem conta, sem rastreio', 'Fără cont, fără urmărire'],
   'RenovCalc ne demande ni nom, ni adresse, ni accès à l’appareil photo, à la position ou aux contacts. L’app ne contient ni publicité, ni mesure d’audience, et n’envoie vos calculs à aucun serveur.': [
@@ -456,12 +456,12 @@ export const TEXTES = {
   ],
   'L’exception : le PDF que vous partagez': ['The exception: the PDF you share', 'La excepción: el PDF que comparte', 'Die Ausnahme: das PDF, das Sie teilen', 'L’eccezione: il PDF che condivide', 'A exceção: o PDF que partilha', 'Excepția: PDF-ul pe care îl trimiteți'],
   'Quand vous touchez « Partager le PDF », un fichier est créé dans l’espace privé de l’app le temps du partage, puis effacé : tout de suite sur iPhone, à l’ouverture suivante sur Android. L’app ou la personne à qui vous l’envoyez en garde sa propre copie. RenovCalc ne contrôle pas ce qu’elle devient.': [
-    'When you tap “Partager le PDF” (Share the PDF), a file is created in the app’s private storage while you share it, then erased: right away on iPhone, the next time the app opens on Android. The app or person you send it to keeps their own copy. RenovCalc has no control over what becomes of it.',
-    'Cuando toca «Partager le PDF» (Compartir el PDF), se crea un archivo en el espacio privado de la app mientras se comparte, y después se borra: enseguida en iPhone, la próxima vez que se abre la app en Android. La app o la persona a quien lo envía guarda su propia copia. RenovCalc no controla lo que ocurre con ella.',
-    'Wenn Sie auf „Partager le PDF“ (PDF teilen) tippen, wird für die Dauer des Teilens eine Datei im privaten Speicher der App erstellt und danach gelöscht: auf dem iPhone sofort, auf Android beim nächsten Öffnen. Die App oder Person, an die Sie sie senden, behält eine eigene Kopie. RenovCalc hat keinen Einfluss darauf, was damit geschieht.',
-    'Quando tocca «Partager le PDF» (Condividi il PDF), viene creato un file nello spazio privato dell’app per il tempo della condivisione, poi viene cancellato: subito su iPhone, alla successiva apertura su Android. L’app o la persona a cui lo invia ne conserva una propria copia. RenovCalc non controlla che cosa ne sarà.',
-    'Quando toca em «Partager le PDF» (Partilhar o PDF), é criado um ficheiro no espaço privado da app durante a partilha e depois apagado: de imediato no iPhone, na abertura seguinte no Android. A app ou a pessoa a quem o envia guarda a sua própria cópia. O RenovCalc não controla o que lhe acontece.',
-    'Când atingeți „Partager le PDF” (Trimiteți PDF-ul), se creează un fișier în spațiul privat al aplicației pe durata trimiterii, apoi este șters: imediat pe iPhone, la următoarea deschidere pe Android. Aplicația sau persoana căreia i-l trimiteți păstrează propria copie. RenovCalc nu controlează ce se întâmplă cu ea.',
+    'When you tap “Share the PDF”, a file is created in the app’s private storage while you share it, then erased: right away on iPhone, the next time the app opens on Android. The app or person you send it to keeps their own copy. RenovCalc has no control over what becomes of it.',
+    'Cuando toca «Compartir el PDF», se crea un archivo en el espacio privado de la app mientras se comparte, y después se borra: enseguida en iPhone, la próxima vez que se abre la app en Android. La app o la persona a quien lo envía guarda su propia copia. RenovCalc no controla lo que ocurre con ella.',
+    'Wenn Sie auf „PDF teilen“ tippen, wird für die Dauer des Teilens eine Datei im privaten Speicher der App erstellt und danach gelöscht: auf dem iPhone sofort, auf Android beim nächsten Öffnen. Die App oder Person, an die Sie sie senden, behält eine eigene Kopie. RenovCalc hat keinen Einfluss darauf, was damit geschieht.',
+    'Quando tocca «Condividi il PDF», viene creato un file nello spazio privato dell’app per il tempo della condivisione, poi viene cancellato: subito su iPhone, alla successiva apertura su Android. L’app o la persona a cui lo invia ne conserva una propria copia. RenovCalc non controlla che cosa ne sarà.',
+    'Quando toca em «Partilhar o PDF», é criado um ficheiro no espaço privado da app durante a partilha e depois apagado: de imediato no iPhone, na abertura seguinte no Android. A app ou a pessoa a quem o envia guarda a sua própria cópia. O RenovCalc não controla o que lhe acontece.',
+    'Când atingeți „Trimiteți PDF-ul”, se creează un fișier în spațiul privat al aplicației pe durata trimiterii, apoi este șters: imediat pe iPhone, la următoarea deschidere pe Android. Aplicația sau persoana căreia i-l trimiteți păstrează propria copie. RenovCalc nu controlează ce se întâmplă cu ea.',
   ],
   'Ce que fait votre téléphone': ['What your phone does', 'Lo que hace su teléfono', 'Was Ihr Telefon macht', 'Che cosa fa il suo telefono', 'O que o seu telemóvel faz', 'Ce face telefonul dumneavoastră'],
   'Le système du téléphone, son clavier et sa boutique d’apps suivent leurs propres règles. Si vous sauvegardez votre iPhone, par exemple avec iCloud, cette sauvegarde peut contenir l’estimation en cours. Sur iPhone, l’aperçu de RenovCalc est flouté dans le sélecteur d’apps.': [

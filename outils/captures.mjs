@@ -1,6 +1,7 @@
 // Refait les captures des apps pour le site, dans chaque langue, en clair et en sombre.
 //   node outils/captures.mjs garanzo ../garanto [fr en …]
 //   node outils/captures.mjs pagemyday ../page-my-day [fr en …]
+//   node outils/captures.mjs renovcalc ../renovcalc [fr en …]
 // Il faut `npm ci` dans le dépôt de l'app, et Playwright. L'app tourne dans un navigateur, avec les
 // exemples ci-dessous : jamais de vraies données. Le dépôt de l'app n'est pas modifié.
 import { execFileSync } from 'node:child_process';
@@ -17,7 +18,7 @@ import { createServer } from 'node:http';
 import { createRequire } from 'node:module';
 import { tmpdir } from 'node:os';
 import { dirname, extname, join, resolve } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 import { LANGUES } from './textes.mjs';
 
@@ -271,6 +272,8 @@ const APPS = {
     marge: 12,
     ensuite: `await Storage.setItem('preferences', '{"theme":"auto","melange":"corail","rappelSauvegarde":false}');`,
   },
+  // RenovCalc a son propre exemple, qui s'ouvre depuis l'accueil.
+  renovcalc: {},
 };
 
 /** Une copie de l'app qui range les exemples dans sa base au premier démarrage. */
@@ -285,7 +288,17 @@ function construire(nom, depot) {
     recursive: true,
     verbatimSymlinks: true,
   });
-  const racine = join(app, 'src/app/_layout.tsx');
+  if (APPS[nom].exemples) semerExemples(nom, join(app, 'src/app/_layout.tsx'));
+  const sortie = join(dossier, 'web');
+  execFileSync('npx', ['expo', 'export', '-p', 'web', '--output-dir', sortie], {
+    cwd: app,
+    env: { ...process.env, CI: '1' },
+    stdio: ['ignore', 'ignore', 'inherit'],
+  });
+  return sortie;
+}
+
+function semerExemples(nom, racine) {
   const code = readFileSync(racine, 'utf8');
   const semer = `await preparerBase(db);
   if (!localStorage.getItem('exemples')) {
@@ -298,13 +311,6 @@ function construire(nom, depot) {
     racine,
     `${APPS[nom].importer}\n${code.replace('await preparerBase(db);', () => semer)}`,
   );
-  const sortie = join(dossier, 'web');
-  execFileSync('npx', ['expo', 'export', '-p', 'web', '--output-dir', sortie], {
-    cwd: app,
-    env: { ...process.env, CI: '1' },
-    stdio: ['ignore', 'ignore', 'inherit'],
-  });
-  return sortie;
 }
 
 const TYPES = {
@@ -315,7 +321,18 @@ const TYPES = {
   '.png': 'image/png',
 };
 
-async function photographier(nom, web, langues) {
+/** Un texte qui n'est à l'écran qu'une fois l'exemple affiché. */
+async function attendre(nom, page, langue, depot) {
+  if (nom !== 'renovcalc') {
+    const repere = nom === 'garanzo' ? ACHATS[langue][4] : AGENDA[langue][1][15];
+    return page.getByText(repere).first().waitFor();
+  }
+  const textes = (await import(pathToFileURL(join(depot, `src/textes/${langue}.ts`)).href))[langue];
+  await page.getByText(textes.accueil.essayer, { exact: true }).click();
+  await page.getByText(textes.exemple.parquet, { exact: true }).waitFor();
+}
+
+async function photographier(nom, web, langues, depot) {
   const { exemples, marge = 0 } = APPS[nom];
   const serveur = createServer((demande, reponse) => {
     const voulu = join(web, decodeURIComponent(demande.url.split('?')[0]));
@@ -341,12 +358,9 @@ async function photographier(nom, web, langues) {
       });
       const page = await contexte.newPage();
       await page.clock.setFixedTime(new Date(JOUR));
-      await page.addInitScript((x) => (globalThis.EXEMPLES = x), exemples(langue));
+      if (exemples) await page.addInitScript((x) => (globalThis.EXEMPLES = x), exemples(langue));
       await page.goto(`http://localhost:${serveur.address().port}/`);
-      await page
-        .getByText(nom === 'garanzo' ? ACHATS[langue][4] : AGENDA[langue][1][15])
-        .first()
-        .waitFor();
+      await attendre(nom, page, langue, depot);
       await page.evaluate((haut) => {
         const racine = document.getElementById('root');
         let dessous = document.elementFromPoint(innerWidth / 2, 1);
@@ -383,11 +397,12 @@ async function photographier(nom, web, langues) {
 
 const [, , nom, depot, ...langues] = process.argv;
 if (!APPS[nom] || !depot) {
-  console.error('Usage : node outils/captures.mjs garanzo|pagemyday <dépôt de l’app> [langues]');
+  console.error('Usage : node outils/captures.mjs garanzo|pagemyday|renovcalc <dépôt de l’app> [langues]');
   process.exit(1);
 }
 await photographier(
   nom,
   construire(nom, resolve(depot)),
   langues.length ? langues : Object.keys(LANGUES),
+  resolve(depot),
 );

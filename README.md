@@ -26,8 +26,8 @@ de l'éditeur (fichier `CNAME`).
   outil de statistiques est ajouté un jour.
 - `renovcalc/index.html` : la présentation. Écrit à la main.
 - `renovcalc/assistance.html` : contact et questions courantes. Écrit à la main.
-- `renovcalc/confidentialite.html` : mêmes textes que `src/app/confidentialite.tsx` dans le dépôt
-  de RenovCalc. Les changer ensemble.
+- `renovcalc/confidentialite.html` : mêmes textes que `src/textes/` dans le dépôt de
+  RenovCalc, dans chaque langue. Les changer ensemble.
 - `sitemap.xml` et `robots.txt` : pour les moteurs de recherche. Ajouter chaque nouvelle page à
   `sitemap.xml`.
 - `images/` : captures des apps, avec des achats, des prix et des événements d'exemple. Chaque app
@@ -42,6 +42,7 @@ de l'éditeur (fichier `CNAME`).
   ```sh
   node outils/captures.mjs garanzo ../garanto
   node outils/captures.mjs pagemyday ../page-my-day
+  node outils/captures.mjs renovcalc ../renovcalc
   ```
 
 - `polices/` : Bricolage Grotesque (licence SIL OFL), servie par le site, sans Google Fonts.
