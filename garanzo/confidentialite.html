@@ -7,10 +7,12 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="favicon.png">
 <link rel="stylesheet" href="../apps.css">
+<script src="../langue.js"></script>
 <script>
   (function () {
     var connues = ["fr","en","es","de","it","pt","ro"];
-    var voulues = navigator.languages || [navigator.language || ''];
+    var choisie = window.langueChoisie ? langueChoisie() : null;
+    var voulues = [choisie].concat(navigator.languages || [navigator.language || '']);
     var langue = 'en';
     for (var i = 0; i < voulues.length; i++) {
       var code = String(voulues[i]).slice(0, 2).toLowerCase();
