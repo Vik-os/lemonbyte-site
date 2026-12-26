@@ -82,7 +82,7 @@ ul {
   list-style: none;
 }
 
-/* Le grand bouton vers l'accueil, en citron pour rester visible partout. Le même dans style.css. */
+/* Le grand bouton vers l'accueil, aux couleurs de l'app. Celui de style.css est en citron. */
 .retour {
   display: flex;
   align-items: center;
@@ -90,8 +90,8 @@ ul {
   width: fit-content;
   padding: 13px 28px 13px 20px;
   border-radius: 999px;
-  background: #ffdd2e;
-  color: #16361f;
+  background: var(--accent);
+  color: var(--fond);
   font-size: 21px;
   font-weight: 700;
   line-height: 1.2;
@@ -106,10 +106,12 @@ ul {
   mask: url('favicon.svg') center / contain no-repeat;
 }
 .retour:hover {
-  background: #ffc700;
+  text-decoration: underline;
 }
 .bande .retour {
   margin-bottom: 26px;
+  background: color-mix(in srgb, var(--aplat) 12%, #fff);
+  color: var(--aplat);
 }
 footer .retour {
   margin-bottom: 28px;

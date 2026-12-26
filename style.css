@@ -355,7 +355,7 @@ footer {
   margin: 0 0 10px;
 }
 
-/* Le grand bouton vers l'accueil, en citron pour rester visible partout. Le même dans apps.css. */
+/* Le grand bouton vers l'accueil. Dans apps.css, il prend les couleurs de l'app. */
 .retour {
   display: flex;
   align-items: center;
