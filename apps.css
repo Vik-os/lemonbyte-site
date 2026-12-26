@@ -82,6 +82,39 @@ ul {
   list-style: none;
 }
 
+/* Le grand bouton vers l'accueil, en citron pour rester visible partout. Le même dans style.css. */
+.retour {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: fit-content;
+  padding: 13px 28px 13px 20px;
+  border-radius: 999px;
+  background: #ffdd2e;
+  color: #16361f;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+}
+.retour::before {
+  content: '';
+  flex: none;
+  width: 32px;
+  height: 32px;
+  background: currentColor;
+  mask: url('favicon.svg') center / contain no-repeat;
+}
+.retour:hover {
+  background: #ffc700;
+}
+.bande .retour {
+  margin-bottom: 26px;
+}
+footer .retour {
+  margin-bottom: 28px;
+}
+
 /* L'aplat du haut : le menu, puis le titre ou la présentation. */
 .bande {
   position: relative;
