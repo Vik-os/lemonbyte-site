@@ -12,6 +12,8 @@ de l'éditeur (fichier `CNAME`).
   elle. Commun à Garanzo, RenovCalc et Page My Day.
 - Chaque page, sauf l'accueil, a un grand bouton « Retour à l'accueil » (`.retour`) en haut. Les pages
   des apps l'ont aussi en bas. En mettre un sur toute nouvelle page.
+- Chaque page se termine par « Cette page n'a ni cookie ni traceur. », dans sa langue. À retirer si un
+  outil de statistiques est ajouté un jour.
 - `renovcalc/index.html` : la présentation. Écrit à la main.
 - `renovcalc/assistance.html` : contact et questions courantes. Écrit à la main.
 - `renovcalc/confidentialite.html` : mêmes textes que `src/app/confidentialite.tsx` dans le dépôt
