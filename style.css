@@ -355,6 +355,36 @@ footer {
   margin: 0 0 10px;
 }
 
+/* Le grand bouton vers l'accueil. Dans apps.css, il prend les couleurs de l'app. */
+.retour {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: fit-content;
+  padding: 13px 28px 13px 20px;
+  border-radius: 999px;
+  background: #ffdd2e;
+  color: #16361f;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+}
+.retour::before {
+  content: '';
+  flex: none;
+  width: 32px;
+  height: 32px;
+  background: currentColor;
+  mask: url('favicon.svg') center / contain no-repeat;
+}
+.retour:hover {
+  background: #ffc700;
+}
+.texte .retour {
+  margin-bottom: 40px;
+}
+
 footer {
   display: flex;
   flex-wrap: wrap;

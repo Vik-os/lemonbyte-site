@@ -82,6 +82,41 @@ ul {
   list-style: none;
 }
 
+/* Le grand bouton vers l'accueil, aux couleurs de l'app. Celui de style.css est en citron. */
+.retour {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: fit-content;
+  padding: 13px 28px 13px 20px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--fond);
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+}
+.retour::before {
+  content: '';
+  flex: none;
+  width: 32px;
+  height: 32px;
+  background: currentColor;
+  mask: url('favicon.svg') center / contain no-repeat;
+}
+.retour:hover {
+  text-decoration: underline;
+}
+.bande .retour {
+  margin-bottom: 26px;
+  background: color-mix(in srgb, var(--aplat) 12%, #fff);
+  color: var(--aplat);
+}
+footer .retour {
+  margin-bottom: 28px;
+}
+
 /* L'aplat du haut : le menu, puis le titre ou la présentation. */
 .bande {
   position: relative;
@@ -227,10 +262,12 @@ ul {
 }
 .pagemyday .bande::before {
   top: 0;
-  right: -30px;
-  width: 610px;
-  height: 480px;
-  background: radial-gradient(circle, #ffffff24 33px, transparent 34px) 0 0 / 110px 110px;
+  right: 0;
+  bottom: 0;
+  width: 550px;
+  /* « round » ajuste l'écart pour finir sur une rangée entière, quelle que soit la hauteur. */
+  background: radial-gradient(circle, #ffffff24 33px, transparent 34px) 0 0 / 110px 110px repeat
+    round;
 }
 
 /* Le texte, sur le fond clair. */
@@ -323,7 +360,7 @@ footer p,
     right: -120px;
   }
   .pagemyday .bande::before {
-    right: -260px;
+    right: -220px;
   }
   main {
     padding-top: 16px;
