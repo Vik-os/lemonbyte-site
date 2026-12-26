@@ -31,9 +31,19 @@ de l'éditeur (fichier `CNAME`).
 - `sitemap.xml` et `robots.txt` : pour les moteurs de recherche. Ajouter chaque nouvelle page à
   `sitemap.xml`.
 - `images/` : captures des apps, avec des achats, des prix et des événements d'exemple. Chaque app
-  en a deux, du même écran : `nom.webp` (thème clair) et `nom-sombre.webp` (thème sombre), montrée
-  quand l'interrupteur « Thème sombre » de cette app est allumé, et sur la page de l'app
-  si l'appareil du visiteur est en sombre. `soleil.svg` et `lune.svg` sont ses dessins.
+  en a deux par langue, du même écran : `nom.webp` (thème clair) et `nom-sombre.webp` (thème sombre),
+  montrée quand l'interrupteur « Thème sombre » de cette app est allumé, et sur la page de l'app
+  si l'appareil du visiteur est en sombre. Le français est dans `images/`, les autres langues dans
+  `images/en/`, `images/es/`… Une page traduite prend la capture de sa langue si elle existe, sinon la
+  française. `soleil.svg` et `lune.svg` sont les dessins de l'interrupteur.
+- `outils/captures.mjs` refait ces captures, avec Playwright. Il ouvre l'app dans un navigateur, avec
+  des exemples écrits dans le script :
+
+  ```sh
+  node outils/captures.mjs garanzo ../garanto
+  node outils/captures.mjs pagemyday ../page-my-day
+  ```
+
 - `polices/` : Bricolage Grotesque (licence SIL OFL), servie par le site, sans Google Fonts.
 - `garanzo/` : les pages de Garanzo. **Ne pas modifier à la main** : elles sont produites par
   `site/generer.ts` dans le dépôt de l'application, à partir des mêmes textes que l'app :

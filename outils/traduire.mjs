@@ -3,7 +3,7 @@
 // Une phrase française changée ou ajoutée doit l'être aussi dans `textes.mjs` : le script s'arrête
 // et dit laquelle manque. Il remplit aussi, dans les pages françaises, ce qui est entre
 // <!--versions--> et <!--langues-->.
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, posix } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -35,6 +35,9 @@ function versLangue(chemin, langue) {
   if (langue === 'fr') return chemin;
   if (PAGES.includes(chemin))
     return posix.join(posix.dirname(chemin), langue, posix.basename(chemin));
+  // Une capture dans la langue de la page, si `captures.mjs` en a fait une.
+  const capture = chemin.replace(/^images\//, `images/${langue}/`);
+  if (capture !== chemin && existsSync(join(RACINE, capture))) return capture;
   return chemin.replace(/^(garanzo|pagemyday)\/fr\//, `$1/${langue}/`);
 }
 const adresse = (page, langue) =>
