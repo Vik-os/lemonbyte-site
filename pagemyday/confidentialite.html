@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../apps.css">
 <script>
 (function () {
-  var connues = ["fr","en","es","de","pt","ro"];
+  var connues = ["fr","en","es","de","it","pt","ro"];
   var langue = (navigator.languages || [navigator.language || ''])
     .map(function (x) { return String(x).slice(0, 2).toLowerCase(); })
     .filter(function (x) { return connues.indexOf(x) >= 0; })[0] || 'en';
@@ -27,6 +27,7 @@
 <li><a href="en/confidentialite.html" lang="en">English</a></li>
 <li><a href="es/confidentialite.html" lang="es">Español</a></li>
 <li><a href="de/confidentialite.html" lang="de">Deutsch</a></li>
+<li><a href="it/confidentialite.html" lang="it">Italiano</a></li>
 <li><a href="pt/confidentialite.html" lang="pt">Português</a></li>
 <li><a href="ro/confidentialite.html" lang="ro">Română</a></li>
 </ul>
