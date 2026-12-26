@@ -397,6 +397,10 @@ footer p {
   margin: 0;
   font-weight: 650;
 }
+footer .cookies {
+  flex-basis: 100%;
+  font-weight: 400;
+}
 footer nav {
   display: flex;
   gap: 24px;
