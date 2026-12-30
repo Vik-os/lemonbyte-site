@@ -260,14 +260,31 @@ export const TEXTES = {
   // Mentions légales
   'Mentions légales, LemonByte': ['Legal notice, LemonByte', 'Aviso legal, LemonByte', 'Impressum, LemonByte', 'Note legali, LemonByte', 'Aviso legal, LemonByte', 'Mențiuni legale, LemonByte'],
   'Éditeur': ['Publisher', 'Editor', 'Herausgeber', 'Editore', 'Editor', 'Editor'],
-  'Ce site est édité par LemonByte. Le nom de l’entrepreneur, son adresse et son téléphone seront ajoutés ici prochainement.': [
-    'This site is published by LemonByte. The owner’s name, address and phone number will be added here soon.',
-    'Este sitio está editado por LemonByte. El nombre del empresario, su dirección y su teléfono se añadirán aquí próximamente.',
-    'Diese Website wird von LemonByte herausgegeben. Name, Anschrift und Telefonnummer des Unternehmers werden hier in Kürze ergänzt.',
-    'Questo sito è pubblicato da LemonByte. Il nome dell’imprenditore, l’indirizzo e il telefono saranno aggiunti qui prossimamente.',
-    'Este site é editado pela LemonByte. O nome do empresário, a morada e o telefone serão acrescentados aqui em breve.',
-    'Acest site este editat de LemonByte. Numele întreprinzătorului, adresa și telefonul vor fi adăugate aici în curând.',
+  'Ce site est édité par Victor Hrab EI (entrepreneur individuel), sous le nom LemonByte.': [
+    'This site is published by Victor Hrab EI (sole trader registered in France), under the name LemonByte.',
+    'Este sitio está editado por Victor Hrab EI (empresa individual francesa), con el nombre LemonByte.',
+    'Diese Website wird von Victor Hrab EI (französisches Einzelunternehmen) unter dem Namen LemonByte herausgegeben.',
+    'Questo sito è pubblicato da Victor Hrab EI (impresa individuale francese), con il nome LemonByte.',
+    'Este site é editado por Victor Hrab EI (empresa individual francesa), sob o nome LemonByte.',
+    'Acest site este editat de Victor Hrab EI (întreprindere individuală franceză), sub numele LemonByte.',
   ],
+  'Direction de la publication : Victor Hrab': [
+    'Responsible for publication: Victor Hrab',
+    'Responsable de la publicación: Victor Hrab',
+    'Verantwortlich für den Inhalt: Victor Hrab',
+    'Responsabile della pubblicazione: Victor Hrab',
+    'Responsável pela publicação: Victor Hrab',
+    'Responsabil de publicare: Victor Hrab',
+  ],
+  '4 Venelle Leila Alaoui, 76100 Rouen, France': [
+    '4 Venelle Leila Alaoui, 76100 Rouen, France',
+    '4 Venelle Leila Alaoui, 76100 Rouen, France',
+    '4 Venelle Leila Alaoui, 76100 Rouen, France',
+    '4 Venelle Leila Alaoui, 76100 Rouen, France',
+    '4 Venelle Leila Alaoui, 76100 Rouen, France',
+    '4 Venelle Leila Alaoui, 76100 Rouen, France',
+  ],
+  'Téléphone :': ['Phone:', 'Teléfono:', 'Telefon:', 'Telefono:', 'Telefone:', 'Telefon:'],
   'Immatriculation : 134 671 635 RCS Rouen': [
     'French trade register: 134 671 635 RCS Rouen',
     'Registro mercantil francés: 134 671 635 RCS Rouen',

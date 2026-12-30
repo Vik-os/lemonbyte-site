@@ -16,8 +16,8 @@ de l'éditeur (fichier `CNAME`).
   navigateur du visiteur, pour les adresses qui ne la disent pas, comme `lemonbyte.fr`.
 - `index.html` : la présentation et la vitrine des apps. Écrit à la main. Le commentaire en haut
   de la vitrine dit comment ajouter une app ou mettre son lien App Store.
-- `mentions-legales.html` : obligatoire pour un site professionnel. Écrit à la main. Il reste à
-  y mettre le nom de l'entrepreneur (suivi de « EI »), l'adresse et le téléphone.
+- `mentions-legales.html` : obligatoire pour un site professionnel. Écrit à la main. À
+  tenir à jour si l'adresse, le téléphone ou l'immatriculation changent.
 - `apps.css` : le style des pages de chaque application, un grand aplat de sa couleur et un motif à
   elle. Commun à Garanzo, RenovCalc et Page My Day.
 - Chaque page, sauf l'accueil, a un grand bouton « Retour à l'accueil » (`.retour`) en haut. Les pages
