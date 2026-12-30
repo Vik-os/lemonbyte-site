@@ -460,6 +460,7 @@ export const TEXTES = {
     'Abra «Orçamento» e toque em «Recomeçar». A estimativa em curso é apagada e não a podemos recuperar.',
     'Deschideți „Buget”, apoi atingeți „Reîncepeți”. Estimarea curentă este ștearsă și nu o putem recupera.',
   ],
+  'Comment nous contacter ?': ['How can I contact you?', '¿Cómo contactar con nosotros?', 'Wie können Sie uns kontaktieren?', 'Come contattarci?', 'Como contactar-nos?', 'Cum ne puteți contacta?'],
   'Confidentialité de RenovCalc': ['RenovCalc privacy', 'Privacidad de RenovCalc', 'Datenschutz bei RenovCalc', 'Privacy di RenovCalc', 'Privacidade do RenovCalc', 'Confidențialitate RenovCalc'],
   'L’essentiel': ['In short', 'Lo esencial', 'Das Wichtigste', 'In breve', 'O essencial', 'Pe scurt'],
   'Votre estimation et vos produits restent sur votre téléphone. Nous ne les recevons pas.': [
@@ -630,13 +631,13 @@ export const TEXTES = {
     'Puteți depune și o plângere la autoritatea pentru protecția datelor din țara dumneavoastră. În Franța, aceasta este CNIL (cnil.fr).',
   ],
   'Responsable et modifications': ['Publisher and changes', 'Responsable y cambios', 'Verantwortliche Stelle und Änderungen', 'Titolare e modifiche', 'Responsável e alterações', 'Responsabil și modificări'],
-  'RenovCalc est édité depuis la France par LemonByte. Vous pouvez nous écrire à lemonbyte.app@gmail.com.': [
-    'RenovCalc is published from France by LemonByte. You can write to us at lemonbyte.app@gmail.com.',
-    'RenovCalc lo publica LemonByte desde Francia. Puede escribirnos a lemonbyte.app@gmail.com.',
-    'RenovCalc wird aus Frankreich von LemonByte herausgegeben. Sie können uns an lemonbyte.app@gmail.com schreiben.',
-    'RenovCalc è pubblicato dalla Francia da LemonByte. Può scriverci a lemonbyte.app@gmail.com.',
-    'O RenovCalc é editado a partir de França pela LemonByte. Pode escrever-nos para lemonbyte.app@gmail.com.',
-    'RenovCalc este publicată din Franța de LemonByte. Ne puteți scrie la lemonbyte.app@gmail.com.',
+  'RenovCalc est édité depuis la France par Victor Hrab EI (entrepreneur individuel), sous le nom LemonByte.': [
+    'RenovCalc is published from France by Victor Hrab EI (sole trader registered in France), under the name LemonByte.',
+    'RenovCalc lo publica desde Francia Victor Hrab EI (empresa individual francesa), con el nombre LemonByte.',
+    'RenovCalc wird aus Frankreich von Victor Hrab EI (französisches Einzelunternehmen) unter dem Namen LemonByte herausgegeben.',
+    'RenovCalc è pubblicato dalla Francia da Victor Hrab EI (impresa individuale francese), con il nome LemonByte.',
+    'O RenovCalc é editado a partir de França por Victor Hrab EI (empresa individual francesa), sob o nome LemonByte.',
+    'RenovCalc este publicată din Franța de Victor Hrab EI (întreprindere individuală franceză), sub numele LemonByte.',
   ],
   'Si cette politique change, la nouvelle version et sa date sont affichées ici.': [
     'If this policy changes, the new version and its date are shown here.',
@@ -646,13 +647,13 @@ export const TEXTES = {
     'Se esta política mudar, a nova versão e a sua data são apresentadas aqui.',
     'Dacă această politică se schimbă, noua versiune și data ei sunt afișate aici.',
   ],
-  'En vigueur depuis le 26 décembre 2026.': [
-    'In effect since 26 December 2026.',
-    'En vigor desde el 26 de diciembre de 2026.',
-    'Gültig seit 26. Dezember 2026.',
-    'Data di entrata in vigore: 26 dicembre 2026.',
-    'Em vigor desde 26 de dezembro de 2026.',
-    'În vigoare din 26 decembrie 2026.',
+  'En vigueur depuis le 30 décembre 2026.': [
+    'In effect since 30 December 2026.',
+    'En vigor desde el 30 de diciembre de 2026.',
+    'Gültig seit 30. Dezember 2026.',
+    'Data di entrata in vigore: 30 dicembre 2026.',
+    'Em vigor desde 30 de dezembro de 2026.',
+    'În vigoare din 30 decembrie 2026.',
   ],
   'Une aide, pas un devis': ['A help, not a quote', 'Una ayuda, no un presupuesto profesional', 'Eine Hilfe, kein Kostenvoranschlag', 'Un aiuto, non un preventivo', 'Uma ajuda, não um orçamento profissional', 'Un ajutor, nu un deviz'],
   'Les résultats dépendent des valeurs que vous saisissez. Ils ne remplacent ni un devis, ni l’avis d’un professionnel, ni la fiche technique du produit.': [
